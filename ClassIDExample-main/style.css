@@ -1,0 +1,48 @@
+.iosevka-charon-mono-light {
+  font-family: "Iosevka Charon Mono", monospace;
+  font-weight: 300;
+  font-style: normal;
+}
+
+
+html {
+  height: 100%;
+  width: 100%;
+}
+body {
+  font-family: Tahoma, san-serif;
+}
+
+
+.little {
+  width: 100px;
+}
+
+
+#big {
+  width: 500px;
+}
+
+
+.part1 {
+  font-family: iosevka-charon-mono-light;
+  color: rgb(6, 124, 228);
+}
+
+.part2 {
+  font-family: iosevka-charon-mono-light;
+  color: chartreuse;
+}
+
+.part3 {
+  font-family: iosevka-charon-mono-light;
+  color: red;
+}
+
+.tuff {
+  border-style: solid;
+}
+
+.cool {
+  background-color: blue;
+}
